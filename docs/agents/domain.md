@@ -2,6 +2,8 @@
 
 工程技能在探查代码库时应当如何使用这个仓库的领域文档。
 
+本仓库的域文档布局：**multi-context（多上下文）**。各子项目各一份 `GLOSSARY.md`，根目录一份 `GLOSSARY-MAP.md` 指向它们；各上下文的架构决定放在各自的 `docs/adr/`。`GLOSSARY-MAP.md` 与各子项目的 `GLOSSARY.md` 在第一次真正写下词条时再建立。
+
 ## 探查之前，先读这些
 
 - 仓库根目录的 **`GLOSSARY.md`**，或者

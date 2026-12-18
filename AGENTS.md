@@ -14,4 +14,4 @@ GitHub Issues，用 `gh` CLI 操作。详见 `docs/agents/issue-tracker.md`。
 
 ### Domain docs
 
-单上下文布局：根目录 `GLOSSARY.md` + `docs/adr/`。详见 `docs/agents/domain.md`。
+多上下文（multi-context）布局：各子项目各一份 `GLOSSARY.md`，根目录一份 `GLOSSARY-MAP.md` 指向它们。详见 `docs/agents/domain.md`。
